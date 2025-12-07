@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    function getFactorial(n) {
+      if (n == 1) {
+        return 1
+      }
+      return n * getFactorial(n - 1);
+    }
+    let n = prompt('请输入要求数的阶乘')
+    document.write(getFactorial(n))
+
+  </script>
+</body>
+
+</html>
